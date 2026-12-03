@@ -1,20 +1,14 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+﻿# Bexon Landing Page
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/9d4eb4d4-7621-42af-9078-82aa0bc1ce67
+A corporate landing page and multi-page showcase built with React, TypeScript, and Vite.
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+Install dependencies and start the dev server:
+- `npm install`
+- `npm run dev`
 
+## Build for Production
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Create a production bundle:
+- `npm run build`
